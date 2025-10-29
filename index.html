@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Pribadi - Anggi Permata</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Anggi Permata Sari</h1>
+      <p class="tagline">Mahasiswi Teknik Informatika | AI & Data Analyst Enthusiast</p>
+      <nav>
+        <ul>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#projek">Projek</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="tentang" class="section">
+    <div class="container flex">
+      <img src="foto anggi.jpeg" alt="Foto Profil" class="profil">
+      <div>
+        <h2>Tentang Saya</h2>
+        <p><p>Halo! Saya <b>Anggi Permata Sari</b>, mahasiswa Teknik Informatika yang memiliki ketertarikan di bidang <i>Artificial Intelligence</i>, <i>Data Analysis</i>, dan <i>Machine Learning</i>. Saya senang belajar bagaimana data dapat diolah menjadi informasi yang bermanfaat, serta bagaimana algoritma dapat membantu dalam pengambilan keputusan secara cerdas. Saat ini, saya terus mengasah kemampuan dalam pemrograman, analisis data, dan pemodelan AI untuk mendukung karier saya di dunia teknologi data.</p>
+      </div>
+    </div>
+  </section>
+
+<section id="projek" class="section bg-light">
+  <div class="container">
+    <h2>Projek Saya</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Pengolahan Data Desa 4G</h3>
+        <p>Analisis dataset cakupan sinyal 4G pada tingkat desa di seluruh Indonesia.</p>
+
+        <input type="checkbox" id="proj1" class="toggle">
+        <label for="proj1" class="btn">Detail Proyek</label>
+
+        <div class="detail">
+          <p>
+            Proyek ini menggunakan dataset <b>desa_4g_fix</b> yang berisi informasi mengenai kondisi geografis
+            serta tingkat cakupan sinyal 4G di setiap desa dan kelurahan di Indonesia. 
+            Tujuan proyek ini adalah untuk menganalisis distribusi wilayah yang belum terjangkau jaringan 4G 
+            dan memberikan insight untuk pengembangan infrastruktur telekomunikasi. 
+            Pengolahan data dilakukan menggunakan Python dan pustaka seperti Pandas serta Matplotlib
+            untuk visualisasi sebaran sinyal.
+          </p>
+          <a href="https://drive.google.com/file/d/1WxZKBPDd-1qUtjGgTA5SpHzS-xiFgA1v/view?usp=drive_link" target="_blank" class="btn">Buka di Drive</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Sistem Informasi Kerja Sama & MoU Digital</h3>
+        <p>Perancangan sistem informasi untuk pengelolaan kerja sama dan dokumen MoU digital.</p>
+
+        <input type="checkbox" id="proj2" class="toggle">
+        <label for="proj2" class="btn">Detail Proyek</label>
+
+        <div class="detail">
+          <p>
+            Proyek ini merupakan rancangan <b>Sistem Informasi Kerja Sama dan MoU Digital</b> 
+            yang digunakan untuk mempermudah proses administrasi dan manajemen mitra baik dalam negeri
+            maupun luar negeri. 
+            Sistem ini dirancang agar setiap dokumen MoU, status kerja sama, dan data mitra dapat
+            dikelola secara terpusat dan terdigitalisasi, sehingga lebih efisien dan transparan.
+          </p>
+          <a href="https://drive.google.com/file/d/1wAWxfO7bwHX3vNZuMFpW3PtC1jpSm-ff/view?usp=drive_link" target="_blank" class="btn">Buka di Drive</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Sistem Pemantauan Tempat Sampah Berbasis IoT</h3>
+        <p>Rancangan sistem IoT dengan sensor dan dashboard pemantauan volume sampah.</p>
+
+        <input type="checkbox" id="proj3" class="toggle">
+        <label for="proj3" class="btn">Detail Proyek</label>
+
+        <div class="detail">
+          <p>
+            Proyek ini merancang <b>sistem pemantauan tempat sampah penuh berbasis IoT</b> 
+            menggunakan sensor ultrasonik untuk mendeteksi ketinggian sampah di dalam kotak. 
+            Sistem dilengkapi dengan dashboard pemantauan dan notifikasi otomatis ketika kotak sampah
+            mencapai kapasitas maksimum. 
+            Rancangan ini ditujukan untuk mendukung efisiensi pengelolaan kebersihan dan sistem smart city.
+          </p>
+          <a href="https://drive.google.com/file/d/1-I6Pt_lAZlKuFtkavCPDeHwFLlttwyD0/view?usp=drive_link" target="_blank" class="btn">Buka di Drive</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <section id="kontak" class="section">
+    <div class="container">
+      <h2>Hubungi Saya</h2>
+      <form action="#" method="post" class="form-container">
+        <label for="nama">Nama Lengkap <span class="required">*</span></label>
+        <input type="text" id="nama" name="nama" required>
+
+        <label for="email">Email <span class="required">*</span></label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan pesan..."></textarea>
+
+        <button type="submit" class="btn">Kirim</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Anggi Permata Sari | Dibuat menggunakan HTML & CSS</p>
+  </footer>
+</body>
+</html>
